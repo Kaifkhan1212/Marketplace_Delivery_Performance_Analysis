@@ -1,0 +1,7 @@
+order_id,reason
+O1006,Exact duplicate record
+O1002,Older updated_at for duplicate order_id
+O1005,Missing or invalid shipping/delivery date
+O1008,Negative promised_days
+O1007,Test order
+O1004,delivered_at outside May 2026
